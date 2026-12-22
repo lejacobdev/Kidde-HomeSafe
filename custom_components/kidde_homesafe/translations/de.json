@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "email": "E-Mail-Adresse",
+          "password": "Passwort",
+          "update_interval_seconds": "Aktualisierungsintervall (Sekunden)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-Mail-Adresse oder Passwort ist falsch.",
+      "unknown": "Unbekannter Fehler",
+      "invalid_update_interval": "Ungültiges Aktualisierungsintervall. Es muss mindestens 5 Sekunden betragen."
+    },
+    "abort": {
+      "already_configured": "Bereits eingerichtet"
+    }
+  }
+}
